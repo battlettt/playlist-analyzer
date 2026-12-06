@@ -1,0 +1,172 @@
+#pa-ext-overlay.pa-ext-panel {
+  position: fixed;
+  top: 72px;
+  right: 20px;
+  z-index: 2147483640;
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 96px);
+  display: flex;
+  flex-direction: column;
+  background: #141921;
+  color: #f4f1ea;
+  border: 1px solid #2b3444;
+  border-radius: 12px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#pa-ext-overlay .pa-ext-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px 12px;
+  border-bottom: 1px solid #262f3d;
+}
+
+#pa-ext-overlay .pa-ext-eyebrow {
+  margin: 0 0 2px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #79b8a8;
+  font-weight: 600;
+}
+
+#pa-ext-overlay .pa-ext-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+  color: #f8f6f0;
+}
+
+#pa-ext-overlay .pa-ext-score {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #c2cbd8;
+}
+
+#pa-ext-overlay .pa-ext-actions {
+  display: flex;
+  gap: 6px;
+}
+
+#pa-ext-overlay .pa-ext-btn {
+  background: #222b38;
+  color: #f4f1ea;
+  border: 1px solid #364255;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#pa-ext-overlay .pa-ext-btn:hover {
+  background: #2c3748;
+}
+
+#pa-ext-overlay .pa-ext-close {
+  font-size: 16px;
+  line-height: 1;
+  padding: 3px 9px;
+}
+
+#pa-ext-overlay .pa-ext-list {
+  margin: 0;
+  padding: 8px 12px 12px;
+  list-style: none;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#pa-ext-overlay .pa-ext-row {
+  display: grid;
+  grid-template-columns: 24px 36px 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 8px;
+  row-gap: 2px;
+  align-items: center;
+  padding: 7px 8px;
+  background: #1b222d;
+  border: 1px solid #252f3e;
+  border-radius: 8px;
+}
+
+#pa-ext-overlay .pa-ext-pos {
+  grid-row: 1 / span 2;
+  font-weight: 700;
+  color: #79b8a8;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+#pa-ext-overlay .pa-ext-was {
+  grid-row: 1 / span 2;
+  font-size: 11px;
+  color: #8f9bb0;
+  font-variant-numeric: tabular-nums;
+}
+
+#pa-ext-overlay .pa-ext-track {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+#pa-ext-overlay .pa-ext-track strong {
+  font-size: 12.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#pa-ext-overlay .pa-ext-track span {
+  font-size: 11px;
+  color: #9ba7bb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#pa-ext-overlay .pa-ext-meta {
+  grid-column: 3;
+  font-size: 11px;
+  color: #b7c2d2;
+  font-variant-numeric: tabular-nums;
+}
+
+#pa-ext-overlay .pa-ext-badge,
+#pa-ext-overlay .pa-ext-end {
+  grid-row: 1 / span 2;
+  grid-column: 4;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+#pa-ext-overlay .pa-ext-compatible {
+  background: rgba(52, 199, 152, 0.16);
+  color: #6ee7b7;
+}
+
+#pa-ext-overlay .pa-ext-energy_boost,
+#pa-ext-overlay .pa-ext-energy_drop {
+  background: rgba(96, 165, 250, 0.18);
+  color: #93c5fd;
+}
+
+#pa-ext-overlay .pa-ext-clash {
+  background: rgba(248, 113, 113, 0.18);
+  color: #fca5a5;
+}
+
+#pa-ext-overlay .pa-ext-end {
+  color: #8f9bb0;
+}

@@ -1066,6 +1066,7 @@
   }
 
   function init() {
+    if (!$("pa-analyze")) return;
     $("pa-analyze").addEventListener("click", run);
     $("pa-example-sunset").addEventListener("click", function () { loadExample("sunset-drive.csv", "Sunset Drive"); });
     $("pa-example-mixed").addEventListener("click", function () { loadExample("mixed-bag.json", "Mixed Bag"); });

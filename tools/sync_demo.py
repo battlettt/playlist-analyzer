@@ -49,7 +49,11 @@ def main():
         handle.write(index)
     with open(os.path.join(ROOT, "docs", "app.js"), "w", encoding="utf-8") as handle:
         handle.write(app)
-    print("docs/index.html and docs/app.js are in sync")
+    ext_dir = os.path.join(ROOT, "extension")
+    if os.path.isdir(ext_dir):
+        with open(os.path.join(ext_dir, "engine.js"), "w", encoding="utf-8") as handle:
+            handle.write(app)
+    print("docs/index.html, docs/app.js, and extension/engine.js are in sync")
     return 0
 
 

@@ -1,7 +1,7 @@
 """Core data types."""
 
 from dataclasses import dataclass, field
-from typing import List, Optional
+from typing import Any, Dict, List, Optional
 
 from .keys import CamelotKey
 
@@ -18,6 +18,8 @@ class Track:
     key_raw: str = ""
     duration: Optional[float] = None  # seconds
     genre: Optional[str] = None
+    file_path: Optional[str] = None
+    source_id: Optional[str] = None
 
     @property
     def label(self):
@@ -46,6 +48,7 @@ class Playlist:
     source_format: str = ""
     energy_scale: str = "0-10"
     warnings: List[str] = field(default_factory=list)
+    source_meta: Dict[str, Any] = field(default_factory=dict)
 
     def __len__(self):
         return len(self.tracks)

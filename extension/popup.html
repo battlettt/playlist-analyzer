@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Playlist Analyzer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="ext-header">
+    <div>
+      <p class="ext-eyebrow">Playlist Analyzer</p>
+      <h1 id="ext-playlist-name" class="ext-title">Waiting for playlist tab</h1>
+      <p id="ext-platform-meta" class="ext-sub">Open a Spotify Web or YouTube Music playlist tab.</p>
+    </div>
+    <button id="ext-rescan" type="button" class="ext-btn">Rescan</button>
+  </header>
+
+  <section class="ext-toolbar">
+    <label class="ext-btn ext-file-btn" for="ext-meta-file">
+      Load Rekordbox XML / CSV
+      <input id="ext-meta-file" type="file" accept=".xml,.csv,.tsv,.json,.txt" hidden>
+    </label>
+    <button id="ext-analyze" type="button" class="ext-btn ext-btn-primary" disabled>Analyze Flow</button>
+    <button id="ext-show-page" type="button" class="ext-btn" disabled>Show in Page</button>
+    <button id="ext-export-m3u" type="button" class="ext-btn" disabled>Export M3U8</button>
+  </section>
+
+  <p id="ext-status" class="ext-status" role="status">Scanning active tab...</p>
+
+  <section id="ext-summary" class="ext-summary" hidden></section>
+
+  <section class="ext-table-section">
+    <div class="ext-section-head">
+      <h2>Tracks</h2>
+      <span id="ext-track-count" class="ext-muted">0 tracks</span>
+    </div>
+    <div class="ext-table-wrap">
+      <table class="ext-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Track</th>
+            <th>Key</th>
+            <th>BPM</th>
+            <th>Energy</th>
+          </tr>
+        </thead>
+        <tbody id="ext-tracks-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ext-results" class="ext-results" hidden>
+    <div class="ext-section-head">
+      <h2>Suggested Order</h2>
+      <span id="ext-order-note" class="ext-muted"></span>
+    </div>
+    <ol id="ext-order-list" class="ext-order-list"></ol>
+  </section>
+
+  <script src="engine.js"></script>
+  <script src="extractor.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

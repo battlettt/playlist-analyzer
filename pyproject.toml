@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playlist-analyzer"
+version = "1.1.0"
+description = "Analyze harmonic key flow, tempo transitions, energy curves, and optimal track order for Rekordbox XML, local audio libraries, M3U8, Spotify, CSV, and JSON playlists."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+playlist-analyzer = "playlist_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["playlist_analyzer*"]
+
+[tool.setuptools.package-data]
+playlist_analyzer = ["style.css"]

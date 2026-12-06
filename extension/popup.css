@@ -1,0 +1,253 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 540px;
+  min-height: 420px;
+  max-height: 620px;
+  overflow-y: auto;
+  padding: 14px;
+  background: #12171f;
+  color: #f3f0e8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.ext-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ext-eyebrow {
+  margin: 0;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #79b8a8;
+  font-weight: 600;
+}
+
+.ext-title {
+  margin: 2px 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.ext-sub {
+  margin: 0;
+  font-size: 11.5px;
+  color: #9ba7bb;
+}
+
+.ext-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.ext-btn {
+  background: #1d2531;
+  color: #f3f0e8;
+  border: 1px solid #303c4e;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.ext-btn:hover:not(:disabled) {
+  background: #273242;
+}
+
+.ext-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ext-btn-primary {
+  background: #2c7a6b;
+  border-color: #3a9684;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ext-btn-primary:hover:not(:disabled) {
+  background: #338c7b;
+}
+
+.ext-status {
+  margin: 0 0 10px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: #1a212c;
+  border: 1px solid #283344;
+  color: #c2cbd8;
+  font-size: 11.5px;
+}
+
+.ext-status.ok {
+  border-color: #2f6f5e;
+  color: #a7f3d0;
+}
+
+.ext-status.error {
+  border-color: #8b3636;
+  color: #fca5a5;
+}
+
+.ext-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.ext-tile {
+  background: #18202b;
+  border: 1px solid #273142;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.ext-tile-label {
+  margin: 0;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #8f9bb0;
+}
+
+.ext-tile-value {
+  margin: 2px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ext-tile-note {
+  margin: 2px 0 0;
+  font-size: 10.5px;
+  color: #9ba7bb;
+}
+
+.ext-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 8px 0 6px;
+}
+
+.ext-section-head h2 {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 650;
+}
+
+.ext-muted {
+  font-size: 11px;
+  color: #8f9bb0;
+}
+
+.ext-table-wrap {
+  max-height: 210px;
+  overflow-y: auto;
+  border: 1px solid #252f3e;
+  border-radius: 8px;
+}
+
+.ext-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ext-table th,
+.ext-table td {
+  padding: 5px 6px;
+  border-bottom: 1px solid #202937;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.ext-table th {
+  position: sticky;
+  top: 0;
+  background: #171e29;
+  font-size: 10.5px;
+  color: #9ba7bb;
+  font-weight: 600;
+}
+
+.ext-track-title {
+  display: block;
+  font-weight: 600;
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ext-track-artist {
+  display: block;
+  font-size: 10.5px;
+  color: #8f9bb0;
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ext-input {
+  width: 56px;
+  background: #10151d;
+  color: #f3f0e8;
+  border: 1px solid #303c4e;
+  border-radius: 4px;
+  padding: 3px 5px;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ext-input-energy {
+  width: 46px;
+}
+
+.ext-order-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ext-order-row {
+  display: grid;
+  grid-template-columns: 24px 36px 1fr auto;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 8px;
+  background: #18202b;
+  border: 1px solid #263142;
+  border-radius: 7px;
+}
+
+.ext-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.ext-badge-compatible { background: rgba(52, 199, 152, 0.16); color: #6ee7b7; }
+.ext-badge-energy_boost,
+.ext-badge-energy_drop { background: rgba(96, 165, 250, 0.18); color: #93c5fd; }
+.ext-badge-clash { background: rgba(248, 113, 113, 0.18); color: #fca5a5; }
